@@ -4,11 +4,11 @@ I study Computer Science at UBC (BA, expected May 2028) and work on co-op at the
 
 ### Featured: [chonk.cpp](https://github.com/V3sr/chonk.cpp)
 
-CUDA extensions for `llama.cpp` that run oversized sparse Mixture-of-Experts models on a single GPU (`250+` stars, `21` forks, `#1` on Show HN).
+CUDA extensions for `llama.cpp` that run oversized sparse Mixture-of-Experts models on a single GPU (`285+` stars, `21` forks, `#1` on Show HN).
 
 - **Architecture:** Keeps hot MoE experts cached in GPU VRAM, spills cold experts to host RAM (`64 GB+` recommended), and overlaps async PCIe prefetch and selective prefill streaming with compute.
 - **Measurements:** Across six NVIDIA GPUs (`12 GB` to `48 GB`) on separate `v1.1` Linux cloud receipts, diverse 4K decode scales from `18.27` tok/s on RTX 3060 to `108.21` tok/s on RTX 3090 and `132.06` tok/s on RTX A6000, reaching `150.74` tok/s on repeated 4K prompts (RTX 4090) and `171.36` tok/s on warm code (RTX 5090). Controlled RTX 3090 `v1.1` prefill ran `3.61x to 4.18x` faster than v1, and `Qwen4-35B-A3B` on RTX A4000 reached `133.78` tok/s with 6/6 exact token parity against fitted stock `llama.cpp`. [Benchmark receipts](https://github.com/V3sr/chonk.cpp/tree/v1.2.0/docs/receipts).
-- **Release and adoption:** The companion [NemoChonk-Nano-95B-A7B-chonk-GGUF](https://huggingface.co/V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF) passed `8,468` Hub downloads as of Dec 19. After merging three external PRs, `v1.2.1` shipped the same day to fix missing Windows OpenSSL DLLs (`#5`), consolidate Linux CI builds (`#3`), and add target temperature controls.
+- **Release and adoption:** The companion [NemoChonk-Nano-95B-A7B-chonk-GGUF](https://huggingface.co/V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF) passed `43,400+` Hub downloads as of Dec 20. After merging three external PRs, `v1.2.1` shipped the same day to fix missing Windows OpenSSL DLLs (`#5`), consolidate Linux CI builds (`#3`), and add target temperature controls.
 
 ### Upstream open source
 
@@ -22,5 +22,7 @@ CUDA extensions for `llama.cpp` that run oversized sparse Mixture-of-Experts mod
 - [Looseword](https://v3sr.ca/work/looseword/) (live): Campus platform on Next.js, PostgreSQL (52 tables behind `SECURITY DEFINER`), and fail-closed moderation. 5,003 site page views in 30 days on Vercel and 74,900+ Instagram views separately.
 - [canvas-feedback-import](https://github.com/V3sr/canvas-feedback-import) and [AccessiNote](https://github.com/V3sr/AccessiNote): Chrome extension for conflict-safe Canvas CSV grade imports with preview and undo, and a local FastAPI lecture accessibility tool using faster-whisper and RapidOCR.
 - [Temivor](https://v3sr.ca/work/temivor/) (unreleased prototype): Android and browser automation prototype cutting median browser runtime by 39.8% to 73.0% across 150 mock trials.
+
+Running large MoEs on-prem, building AI workstations, or looking for Day-0 consumer-GPU bring-up? Reach out at [andy@v3sr.ca](mailto:andy@v3sr.ca).
 
 [v3sr.ca](https://v3sr.ca) | [LinkedIn](https://www.linkedin.com/in/andy-li-50b944305/) | [Hugging Face](https://huggingface.co/V3sr) | [andy@v3sr.ca](mailto:andy@v3sr.ca)
