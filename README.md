@@ -8,7 +8,7 @@ CUDA extensions for `llama.cpp` that run oversized sparse Mixture-of-Experts mod
 
 - **Architecture:** Keeps hot MoE experts cached in GPU VRAM, spills cold experts to host RAM (`64 GB+` recommended), and overlaps async PCIe prefetch and selective prefill streaming with compute.
 - **Measurements:** Across six NVIDIA GPUs (`12 GB` to `48 GB`) on separate `v1.1` Linux cloud receipts, diverse 4K decode scales from `18.27` tok/s on RTX 3060 to `108.21` tok/s on RTX 3090 and `132.06` tok/s on RTX A6000, reaching `150.74` tok/s on repeated 4K prompts (RTX 4090) and `171.36` tok/s on warm code (RTX 5090). Controlled RTX 3090 `v1.1` prefill ran `3.61x to 4.18x` faster than v1, and `Qwen4-35B-A3B` on RTX A4000 reached `133.78` tok/s with 6/6 exact token parity against fitted stock `llama.cpp`. [Case study](https://v3sr.ca/work/chonk-cpp/) · [Benchmark receipts](https://github.com/V3sr/chonk.cpp/tree/v1.2.0/docs/receipts).
-- **Release and adoption:** The companion [NemoChonk-Nano-95B-A7B-chonk-GGUF](https://huggingface.co/V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF) passed `43,400+` Hub downloads as of Dec 20. After merging three external PRs, `v1.2.1` shipped the same day to fix missing Windows OpenSSL DLLs (`#5`), consolidate Linux CI builds (`#3`), and add target temperature controls.
+- **Release and adoption:** The companion [NemoChonk-Nano-95B-A7B-chonk-GGUF](https://huggingface.co/V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF) passed `65,900+` Hub downloads as of Dec 21. After merging three external PRs, `v1.2.1` shipped the same day to fix missing Windows OpenSSL DLLs (`#5`), consolidate Linux CI builds (`#3`), and add target temperature controls.
 
 ### Upstream open source
 
