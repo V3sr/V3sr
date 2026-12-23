@@ -1589,7 +1589,7 @@
 <g class="s1">
   <text class="k" x="60" y="54">ML SYSTEMS &amp; CUDA INFERENCE</text>
   <text class="k" x="1140" y="54" text-anchor="end">V3SR.CA</text>
-  <text class="k" x="60" y="404">CREATOR OF CHONK.CPP (250+ STARS, #1 SHOW HN).</text>
+  <text class="k" x="60" y="404">CREATOR OF CHONK.CPP (343+ STARS, #1 SHOW HN).</text>
   <text class="k" x="1140" y="404" text-anchor="end">UBC COMPUTER SCIENCE  &#xB7;  VANCOUVER, BC</text>
 </g>
 <g class="s2">
@@ -1613,7 +1613,7 @@
 <g class="s3">
   <text class="k" x="60" y="48">CHONK.CPP  &#xB7;  6-GPU SINGLE-CARD LADDER</text>
   <text class="big" x="1140" y="54" text-anchor="end">171.36 tok/s on RTX 5090</text>
-  <text class="k xs" x="1140" y="75" text-anchor="end">WARM CODE  &#xB7;  250+ STARS  &#xB7;  #1 SHOW HN  &#xB7;  8,468+ HUB DOWNLOADS (DEC 19)</text>
+  <text class="k xs" x="1140" y="75" text-anchor="end">WARM CODE  &#xB7;  343+ STARS  &#xB7;  #1 SHOW HN  &#xB7;  118,800+ HUB DOWNLOADS (DEC 23)</text>
 
   <text class="k s" x="145" y="308" text-anchor="middle">18.3</text>
   <text class="k s" x="327" y="264" text-anchor="middle">54.4</text>
@@ -1640,6 +1640,6 @@
   <text class="v sm" x="1055" y="366" text-anchor="middle">RTX A6000</text>
   <text class="k xs" x="1055" y="383" text-anchor="middle">48 GB</text>
 
-  <text class="k s" x="600" y="416" text-anchor="middle">WHITE: DIVERSE 4K  &#xB7;  RED: WORKLOAD PEAKS  &#xB7;  UPSTREAM: JUICEFS, SCIPY, PYTORCH, LLAMA.CPP</text>
+  <text class="k s" x="600" y="416" text-anchor="middle">WHITE: DIVERSE 4K  &#xB7;  RED: WORKLOAD PEAKS  &#xB7;  UPSTREAM: JUICEFS, NATS, SCIPY, PYTORCH, LLAMA.CPP</text>
 </g>
 </svg>
